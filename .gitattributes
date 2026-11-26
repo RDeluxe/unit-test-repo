@@ -109,4 +109,4 @@ LightingData.asset filter=lfs diff=lfs merge=lfs -text
 
 # AssetBundles
 
-Assets/StreamingAssets/* binary
+Assets/StreamingAssets/* binary// edited

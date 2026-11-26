@@ -32,4 +32,4 @@ rm -rf "$AGENT_TOOLSDIRECTORY"
 
 # After
 echo "Disk space after:"
-df -h
+df -h// edited
